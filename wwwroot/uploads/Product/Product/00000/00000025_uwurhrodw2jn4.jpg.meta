@@ -1,0 +1,10 @@
+{
+  "OriginalName": "product-3.jpg",
+  "ImageSize": "1024x768",
+  "ThumbSize": "128x96",
+  "EntityTable": "Product",
+  "EntityType": "_adminPanel.souq.ProductRow",
+  "EntityField": "Photo",
+  "EntityProperty": "Photo",
+  "EntityId": "25"
+}
